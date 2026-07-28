@@ -1,8 +1,4 @@
-pandas
 numpy
-matplotlib
-seaborn
+pandas
 scikit-learn
 joblib
-streamlit
-plotly

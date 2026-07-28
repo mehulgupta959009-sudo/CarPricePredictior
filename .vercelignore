@@ -1,0 +1,6 @@
+*.ipynb
+*.pkl
+car_data.csv
+.git
+__pycache__/
+*.pyc
